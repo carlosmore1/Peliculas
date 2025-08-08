@@ -1,0 +1,40 @@
+@model ProyectoPeliculas.Models.PeliculaSugerida
+@{
+    ViewData["Title"] = "Sugerir película";
+}
+
+<h2 class="mb-3">Sugerir película (Deseables)</h2>
+
+<form asp-action="Crear" method="post" novalidate>
+    <div class="mb-3">
+        <label asp-for="Titulo" class="form-label"></label>
+        <input asp-for="Titulo" class="form-control" />
+        <span asp-validation-for="Titulo" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Director" class="form-label"></label>
+        <input asp-for="Director" class="form-control" />
+        <span asp-validation-for="Director" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Año" class="form-label"></label>
+        <input asp-for="Año" class="form-control" type="number" />
+        <span asp-validation-for="Año" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Categoria" class="form-label"></label>
+        <select asp-for="Categoria" class="form-select">
+            <option value="">-- Seleccione --</option>
+            @foreach (var c in ViewBag.Categorias as List<string>)
+            {
+                <option value="@c">@c</option>
+            }
+        </select>
+        <span asp-validation-for="Categoria" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Enviar sugerencia</button>
+</form>
