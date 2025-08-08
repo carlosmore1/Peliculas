@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Carlos\\Documents\\Peliculas 2\\ProyectoPeliculas.csproj": {}
+    "C:\\Users\\Carlos\\Documents\\Peliculas\\ProyectoPeliculas.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Carlos\\Documents\\Peliculas 2\\ProyectoPeliculas.csproj": {
+    "C:\\Users\\Carlos\\Documents\\Peliculas\\ProyectoPeliculas.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Carlos\\Documents\\Peliculas 2\\ProyectoPeliculas.csproj",
+        "projectUniqueName": "C:\\Users\\Carlos\\Documents\\Peliculas\\ProyectoPeliculas.csproj",
         "projectName": "ProyectoPeliculas",
-        "projectPath": "C:\\Users\\Carlos\\Documents\\Peliculas 2\\ProyectoPeliculas.csproj",
+        "projectPath": "C:\\Users\\Carlos\\Documents\\Peliculas\\ProyectoPeliculas.csproj",
         "packagesPath": "C:\\Users\\Carlos\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Carlos\\Documents\\Peliculas 2\\obj\\",
+        "outputPath": "C:\\Users\\Carlos\\Documents\\Peliculas\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Carlos\\AppData\\Roaming\\NuGet\\NuGet.Config"
